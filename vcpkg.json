@@ -1,0 +1,15 @@
+{
+  "name": "ascii-api",
+  "version": "0.1.0",
+  "dependencies": [
+    {
+      "name": "aws-sdk-cpp",
+      "features": ["s3"]
+    },
+    {
+      "name": "opencv4",
+      "default-features": false,
+      "features": ["highgui", "ffmpeg", "jpeg", "png", "tiff", "webp", "ffmpeg"]
+    }
+  ]
+}
